@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 배경 -->
+  <rect width="512" height="512" rx="96" fill="#080808"/>
+  <!-- 카메라 바디 -->
+  <rect x="80" y="160" width="352" height="240" rx="32" fill="#1a1a1a"/>
+  <!-- 상단 범프 (셔터 버튼 부분) -->
+  <rect x="160" y="136" width="96" height="40" rx="12" fill="#1a1a1a"/>
+  <!-- 렌즈 외곽 링 -->
+  <circle cx="256" cy="282" r="88" fill="#0a0a0a"/>
+  <circle cx="256" cy="282" r="80" fill="none" stroke="#00e5ff" stroke-width="4"/>
+  <!-- 렌즈 -->
+  <circle cx="256" cy="282" r="64" fill="#111"/>
+  <circle cx="256" cy="282" r="50" fill="#0d1a1f"/>
+  <!-- 렌즈 반사 -->
+  <circle cx="256" cy="282" r="38" fill="none" stroke="#00e5ff" stroke-width="2" opacity="0.5"/>
+  <circle cx="232" cy="258" r="10" fill="#00e5ff" opacity="0.25"/>
+  <!-- 딜레이 표시 (작은 시계 모양) -->
+  <circle cx="384" cy="192" r="22" fill="#080808" stroke="#00e5ff" stroke-width="2.5"/>
+  <line x1="384" y1="192" x2="384" y2="180" stroke="#00e5ff" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="384" y1="192" x2="393" y2="199" stroke="#00e5ff" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
